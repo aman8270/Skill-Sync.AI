@@ -1,0 +1,11 @@
+title,description,category,skills,experience,tools
+Data Analyst,"Analyze data, create dashboards, generate insights using SQL and visualization tools",data,"python sql excel data analysis power bi","0-2 years","power bi tableau excel"
+Web Developer,"Build responsive UI and frontend applications using modern web technologies",frontend,"html css javascript react ui ux","0-2 years","react vscode chrome"
+Machine Learning Engineer,"Develop ML models, train datasets, and deploy AI solutions",ml,"python machine learning deep learning ai","1-3 years","tensorflow pytorch scikit-learn"
+Backend Developer,"Develop APIs, manage databases, and handle server-side logic",backend,"python django flask api database","0-2 years","django flask postman mysql"
+Data Scientist,"Perform statistical analysis and build predictive models using data",data,"python statistics machine learning data analysis","1-3 years","jupyter pandas numpy"
+Frontend Engineer,"Design UI/UX and build scalable frontend systems",frontend,"javascript react ui ux frontend","1-3 years","react figma vite"
+AI Engineer,"Work on AI models, NLP, and intelligent systems",ml,"python ai nlp deep learning","2+ years","transformers pytorch"
+Full Stack Developer,"Handle both frontend and backend development",backend,"html css javascript python api database","1-3 years","react node flask"
+Business Analyst,"Analyze business data and create reports",data,"excel sql data analysis reporting","0-2 years","excel power bi"
+Software Engineer,"Develop scalable applications and optimize performance",backend,"java python system design api","1-3 years","spring boot docker"

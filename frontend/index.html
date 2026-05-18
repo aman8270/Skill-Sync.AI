@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Resume Analyzer</h1>
+
+    <input type="file" id="resume">
+    <button onclick="uploadResume()">Analyze</button>
+
+    <div id="result" class="hidden">
+        <h2>Score: <span id="score"></span></h2>
+        <div class="progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        <h3>Skills:</h3>
+        <ul id="skills"></ul>
+
+        <h3>Detected Role:</h3>
+        <p id="roles"></p>
+
+        <h3>Recommended Jobs:</h3>
+        <div id="jobs"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

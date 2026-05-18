@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HR Dashboard - SkillSync.AI</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <img src="../assets/logo.png" class="logo-img">
+    <h2>SkillSync.AI - HR Panel</h2>
+</div>
+
+<div class="dashboard-box">
+
+    <!-- JOB DESCRIPTION SECTION -->
+    <div class="job-card">
+        <h3>Job Description Input</h3>
+
+        <p>Option 1: Paste Job Description</p>
+        <textarea id="jobDesc" class="input-box" placeholder="Paste job description here..." rows="5"></textarea>
+
+        <p style="margin-top:20px;">Option 2: Upload Job Description File (PDF/DOCX)</p>
+        <div class="file-upload" style="margin-top: 10px; text-align: left;">
+            <label for="jobFile" class="custom-file-upload">Upload Job File</label>
+            <input type="file" id="jobFile" accept=".pdf,.docx" hidden onchange="document.getElementById('jobFileName').innerText = this.files[0] ? this.files[0].name : 'No file selected'">
+            <span id="jobFileName" style="display: block; margin-top: 8px; color: #94a3b8; font-size: 14px;">No file selected</span>
+        </div>
+    </div>
+
+    <!-- RESUME UPLOAD -->
+    <div class="job-card" style="margin-top: 25px;">
+        <h3>Upload Candidate Resumes (Max 10)</h3>
+        <div class="file-upload" style="margin-top: 10px; text-align: left;">
+            <label for="resumes" class="custom-file-upload">Upload Resumes</label>
+            <input type="file" id="resumes" multiple accept=".pdf,.docx" hidden onchange="document.getElementById('resumesName').innerText = this.files.length > 0 ? this.files.length + ' files selected' : 'No files selected'">
+            <span id="resumesName" style="display: block; margin-top: 8px; color: #94a3b8; font-size: 14px;">No files selected</span>
+        </div>
+    </div>
+
+    <!-- ACTION -->
+    <button onclick="uploadHR()" style="margin-top:25px;">Analyze Candidates</button>
+
+    <!-- RESULTS -->
+    <div id="results" style="margin-top: 30px;"></div>
+
+</div>
+
+<script src="../js/hr.js"></script>
+
+</body>
+</html>

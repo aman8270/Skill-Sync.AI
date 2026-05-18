@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="icon" href="../assets/favicon.ico">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="navbar">
+    <img src="../assets/logo.png" class="logo-img">
+    <h2>SkillSync.AI</h2>
+</div>
+
+<div class="dashboard-box">
+
+    <h2>Upload Resume</h2>
+
+    <!-- FILE UPLOAD -->
+    <div class="file-upload">
+
+        <label for="file" class="custom-file-upload">Upload Resume</label>
+
+        <input type="file" id="file" accept=".pdf,.docx" hidden>
+
+        <span id="file-name">No file selected</span>
+
+    </div>
+
+    <!-- BUTTON -->
+    <button id="analyzeBtn" onclick="uploadResume()">Analyze</button>
+
+    <!-- RESULT -->
+    <div id="result" class="hidden">
+
+        <h2>SCORE: <span id="score"></span></h2>
+
+        <div class="progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        <h3>SKILLS</h3>
+        <div id="skills"></div>
+
+        <h3>RECOMMENDED JOBS</h3>
+        <div id="jobs"></div>
+
+        
+        <div class="feedback-box">
+            <h3>AI RESUME IMPROVEMENT</h3>
+            <ul id="feedback"></ul>
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="../js/dashboard.js" defer></script>
+
+</body>
+</html>
